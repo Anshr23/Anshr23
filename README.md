@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Do not share the knowledge with which you have been blessed with everyone in general, as you do with some people in particular; and know that there are some men in whom Allah, may He he glorified, has placed hidden secrets, which they are forbidden to reveal."
-> ~ Ali ibn Abi Talib (R.A)
+> "History, Despite Its Wrenching Pain, Cannot Be Unlived, But If Faced With Courage, Need Not Be Lived Again."
+> ~ Maya Angelou
 
 
 ```bash
