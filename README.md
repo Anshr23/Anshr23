@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "History, Despite Its Wrenching Pain, Cannot Be Unlived, But If Faced With Courage, Need Not Be Lived Again."
-> ~ Maya Angelou
+> "I Am Certainly Not One Of Those Who Need To Be Prodded. In Fact, If Anything, I Am The Prod."
+> ~ Winston Churchill
 
 
 ```bash
