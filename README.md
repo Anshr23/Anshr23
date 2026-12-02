@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "I Am Certainly Not One Of Those Who Need To Be Prodded. In Fact, If Anything, I Am The Prod."
-> ~ Winston Churchill
+> "He Who Has Never Learned To Obey Cannot Be A Good Commander."
+> ~ Aristotle
 
 
 ```bash
