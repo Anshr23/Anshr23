@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "He Who Has Never Learned To Obey Cannot Be A Good Commander."
-> ~ Aristotle
+> "Think Of All The Beauty Still Left Around You And Be Happy."
+> ~ Anne Frank
 
 
 ```bash
