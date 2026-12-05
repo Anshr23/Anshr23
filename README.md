@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Think Of All The Beauty Still Left Around You And Be Happy."
-> ~ Anne Frank
+> "Failure Is A Detour, Not A Dead-End Street."
+> ~ Zig Ziglar
 
 
 ```bash
