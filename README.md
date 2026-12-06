@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Failure Is A Detour, Not A Dead-End Street."
-> ~ Zig Ziglar
+> "Indigestion Is Charged By God With Enforcing Morality On The Stomach."
+> ~ Victor Hugo
 
 
 ```bash
