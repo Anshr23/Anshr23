@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Indigestion Is Charged By God With Enforcing Morality On The Stomach."
-> ~ Victor Hugo
+> "What regresses, never progresses."
+> ~ Umar ibn Al-Khattāb (R.A)
 
 
 ```bash
