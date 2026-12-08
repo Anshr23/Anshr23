@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "What regresses, never progresses."
-> ~ Umar ibn Al-Khattāb (R.A)
+> "What Can You Do To Promote World Peace? Go Home And Love Your Family."
+> ~ Mother Teresa
 
 
 ```bash
