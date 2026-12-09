@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "What Can You Do To Promote World Peace? Go Home And Love Your Family."
-> ~ Mother Teresa
+> "Disneyland Is A Show."
+> ~ Walt Disney
 
 
 ```bash
