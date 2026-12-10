@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Disneyland Is A Show."
-> ~ Walt Disney
+> "You Are Not Only Responsible For What You Say, But Also For What You Do Not Say."
+> ~ Martin Luther
 
 
 ```bash
