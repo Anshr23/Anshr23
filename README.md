@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "You Are Not Only Responsible For What You Say, But Also For What You Do Not Say."
-> ~ Martin Luther
+> "Trust is that there should be no difference between what you do and say and what you think."
+> ~ Umar ibn Al-Khattāb (R.A)
 
 
 ```bash
