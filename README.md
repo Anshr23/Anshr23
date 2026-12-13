@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "I Have Found The Paradox, That If You Love Until It Hurts, There Can Be No More Hurt, Only More Love."
-> ~ Mother Teresa
+> "The one who has no control over his desires has no control over his mind."
+> ~ Ali ibn Abi Talib (R.A)
 
 
 ```bash
