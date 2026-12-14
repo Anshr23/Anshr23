@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "The one who has no control over his desires has no control over his mind."
-> ~ Ali ibn Abi Talib (R.A)
+> "Opportunity Is Missed By Most People Because It Is Dressed In Overalls And Looks Like Work."
+> ~ Thomas A. Edison
 
 
 ```bash
