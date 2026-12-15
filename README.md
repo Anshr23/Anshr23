@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Opportunity Is Missed By Most People Because It Is Dressed In Overalls And Looks Like Work."
-> ~ Thomas A. Edison
+> "Should I Kill Myself, Or Have A Cup Of Coffee?"
+> ~ Albert Camus
 
 
 ```bash
