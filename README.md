@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Should I Kill Myself, Or Have A Cup Of Coffee?"
-> ~ Albert Camus
+> "The Way You See People Is The Way You Treat Them."
+> ~ Zig Ziglar
 
 
 ```bash
