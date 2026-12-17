@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "The Way You See People Is The Way You Treat Them."
-> ~ Zig Ziglar
+> "In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."
+> ~ Warren Buffett
 
 
 ```bash
