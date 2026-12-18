@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "In The Business World, The Rearview Mirror Is Always Clearer Than The Windshield."
-> ~ Warren Buffett
+> "Close your eyes, fall in Love, stay there."
+> ~ Rumi
 
 
 ```bash
