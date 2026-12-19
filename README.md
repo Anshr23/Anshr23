@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Close your eyes, fall in Love, stay there."
-> ~ Rumi
+> "There Is No Darkness But Ignorance."
+> ~ William Shakespeare
 
 
 ```bash
