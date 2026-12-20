@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "There Is No Darkness But Ignorance."
-> ~ William Shakespeare
+> "Hating people because of their color is wrong. And it doesn't matter which color does the hating. It's just plain wrong."
+> ~ Muhammad Ali
 
 
 ```bash
