@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Be like a flower that gives its fragrance even to the hand that crushed it."
-> ~ Ali ibn Abi Talib (R.A)
+> "With God In Charge, I Believe Everything Will Work Out For The Best In The End."
+> ~ Henry Ford
 
 
 ```bash
