@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "With God In Charge, I Believe Everything Will Work Out For The Best In The End."
-> ~ Henry Ford
+> "Let us sacrifice our today so that our children can have a better tomorrow."
+> ~ Abdul Kalam
 
 
 ```bash
