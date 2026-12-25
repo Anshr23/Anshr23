@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Let us sacrifice our today so that our children can have a better tomorrow."
-> ~ Abdul Kalam
+> "Spirituality is recognizing the divine light that is within us all. It doesn't belong to any particular religion; it belongs to everyone."
+> ~ Muhammad Ali
 
 
 ```bash
