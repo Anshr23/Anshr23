@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Spirituality is recognizing the divine light that is within us all. It doesn't belong to any particular religion; it belongs to everyone."
-> ~ Muhammad Ali
+> "When A Man Is Out Of Sight, It Is Not Too Long Before He Is Out Of Mind."
+> ~ Victor Hugo
 
 
 ```bash
