@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Success is not achieved by winning all the time. Real success comes when we rise after we fall."
-> ~ Muhammad Ali
+> "To Give Thanks In Solitude Is Enough. Thanksgiving Has Wings And Goes Where It Must Go. Your Prayer Knows Much More About It Than You Do."
+> ~ Victor Hugo
 
 
 ```bash
