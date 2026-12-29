@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "To Give Thanks In Solitude Is Enough. Thanksgiving Has Wings And Goes Where It Must Go. Your Prayer Knows Much More About It Than You Do."
-> ~ Victor Hugo
+> "He Who Fears To Weep, Should Learn To Be Kind To Those Who Weep."
+> ~ Abu Bakr
 
 
 ```bash
