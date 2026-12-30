@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "He Who Fears To Weep, Should Learn To Be Kind To Those Who Weep."
-> ~ Abu Bakr
+> "God Doesn'T Require Us To Succeed, He Only Requires That You Try."
+> ~ Mother Teresa
 
 
 ```bash
