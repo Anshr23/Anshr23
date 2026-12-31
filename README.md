@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "God Doesn'T Require Us To Succeed, He Only Requires That You Try."
-> ~ Mother Teresa
+> "Fanatics Are Picturesque, Mankind Would Rather See Gestures Than Listen To Reasons."
+> ~ Friedrich Nietzsche
 
 
 ```bash
