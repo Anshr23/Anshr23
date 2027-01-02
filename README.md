@@ -5,8 +5,8 @@
 </p>
 </div>
 
-> "Perfecting one's intellect causes one to speak less, and those words spoken will be adorned with wisdom."
-> ~ Ali ibn Abi Talib (R.A)
+> "As a child of God, I am greater than anything that can happen to me."
+> ~ Abdul Kalam
 
 
 ```bash
